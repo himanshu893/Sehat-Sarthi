@@ -1,3 +1,37 @@
+# ============================================================
+# SENSITIVE FILES - NEVER COMMIT THESE
+# ============================================================
+google-services.json
+GoogleService-Info.plist
+deepblue-backend/gcp-key.json
+deepblue-backend/gen-lang-client-*.json
+deepblue-backend/.env
+*.env
+*.pem
+*.key
+*-key.json
+*service-account*.json
+
+# ============================================================
+# LARGE FILES & ARCHIVES
+# ============================================================
+*.zip
+*.tar.gz
+*.rar
+
+# ============================================================
+# NODE.JS / BACKEND
+# ============================================================
+deepblue-backend/node_modules/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ============================================================
+# FLUTTER / DART
+# ============================================================
 # Miscellaneous
 *.class
 *.log
@@ -18,9 +52,7 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
+# VS Code
 #.vscode/
 
 # Flutter/Dart/Pub related
@@ -39,7 +71,10 @@ app.*.symbols
 # Obfuscation related
 app.*.map.json
 
-# Android Studio will place build artifacts here
+# Android Studio build artifacts
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Android google-services (also covered above)
+android/app/google-services.json
