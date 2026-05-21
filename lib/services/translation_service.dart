@@ -8,7 +8,7 @@ class TranslationService {
   // ⚠️  PASTE YOUR GROQ API KEY HERE
   // Get one free at: https://console.groq.com/keys
   // ──────────────────────────────────────────────────────────────
-  static const String _groqApiKey = 'YOUR_GROQ_API_KEY_HERE';
+  static const String _groqApiKey = 'YOUR_GROQ_API_KEY_HERE'; // Get one free at: https://console.groq.com/keys
 
   static const String _groqBaseUrl = 'https://api.groq.com/openai/v1/chat/completions';
   static const String _model = 'llama-3.3-70b-versatile';

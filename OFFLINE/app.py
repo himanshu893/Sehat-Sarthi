@@ -5,7 +5,7 @@ from groq import Groq
 app = Flask(__name__)
 
 # --- CONFIGURATION ---
-GROQ_API_KEY = os.getenv("GROQ_API_KEY", "GROQ_API_KEY_REDACTED")
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")  # Set this in your environment or .env file
 groq_client = Groq(api_key=GROQ_API_KEY)
 
 @app.after_request
